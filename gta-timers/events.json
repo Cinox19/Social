@@ -1,22 +1,14 @@
 {
   "schemaVersion": 1,
-  "title": "Événements GTA Online • 2026-11-26 → 2026-12-02",
-  "periodStart": "2026-11-26",
-  "periodEnd": "2026-12-02",
-  "updatedAt": "2026-11-26T22:57:12.385595+00:00",
+  "title": "Événements GTA Online • 2026-12-03 → 2026-12-09",
+  "periodStart": "2026-12-03",
+  "periodEnd": "2026-12-09",
+  "updatedAt": "2026-12-04T07:09:33.139451+00:00",
   "sourceName": "GTABase • GTA Online Weekly Update",
   "sourceUrl": "https://www.gtabase.com/gta-online/weekly-update-bonuses-discounts",
   "global": [
     {
-      "title": "Freemode Challenges",
-      "bonus": "x4 GTA$ & RP",
-      "detail": "Bonus hebdomadaire détecté automatiquement.",
-      "priority": true,
-      "activityId": "",
-      "multiplier": 4
-    },
-    {
-      "title": "Stunt Races",
+      "title": "Operation Paper Trail",
       "bonus": "x3 GTA$ & RP",
       "detail": "Bonus hebdomadaire détecté automatiquement.",
       "priority": true,
@@ -24,7 +16,7 @@
       "multiplier": 3
     },
     {
-      "title": "Community Series Jobs",
+      "title": "Money Laundering",
       "bonus": "x3 GTA$ & RP",
       "detail": "Bonus hebdomadaire détecté automatiquement.",
       "priority": true,
@@ -32,111 +24,7 @@
       "multiplier": 3
     },
     {
-      "title": "KnoWay Out",
-      "bonus": "x2 GTA$ & RP",
-      "detail": "Bonus hebdomadaire détecté automatiquement.",
-      "priority": true,
-      "activityId": "",
-      "multiplier": 2
-    },
-    {
-      "title": "Client Jobs",
-      "bonus": "x2 GTA$ & RP",
-      "detail": "Bonus hebdomadaire détecté automatiquement.",
-      "priority": true,
-      "activityId": "",
-      "multiplier": 2
-    },
-    {
-      "title": "New Listings",
-      "bonus": "x2 GTA$ & RP",
-      "detail": "Bonus hebdomadaire détecté automatiquement.",
-      "priority": true,
-      "activityId": "",
-      "multiplier": 2
-    },
-    {
-      "title": "Ron's Missions",
-      "bonus": "x2 GTA$ & RP",
-      "detail": "Bonus hebdomadaire détecté automatiquement.",
-      "priority": true,
-      "activityId": "",
-      "multiplier": 2
-    },
-    {
-      "title": "Lamar's Missions",
-      "bonus": "x2 GTA$ & RP",
-      "detail": "Bonus hebdomadaire détecté automatiquement.",
-      "priority": true,
-      "activityId": "",
-      "multiplier": 2
-    },
-    {
-      "title": "Gerald's Missions",
-      "bonus": "x2 GTA$ & RP",
-      "detail": "Bonus hebdomadaire détecté automatiquement.",
-      "priority": true,
-      "activityId": "",
-      "multiplier": 2
-    },
-    {
-      "title": "Lamar's Lowriders",
-      "bonus": "x2 GTA$ & RP",
-      "detail": "Bonus hebdomadaire détecté automatiquement.",
-      "priority": true,
-      "activityId": "",
-      "multiplier": 2
-    },
-    {
-      "title": "Lester's Missions",
-      "bonus": "x2 GTA$ & RP",
-      "detail": "Bonus hebdomadaire détecté automatiquement.",
-      "priority": true,
-      "activityId": "",
-      "multiplier": 2
-    },
-    {
-      "title": "Mobile Operations",
-      "bonus": "x2 GTA$ & RP",
-      "detail": "Bonus hebdomadaire détecté automatiquement.",
-      "priority": true,
-      "activityId": "",
-      "multiplier": 2
-    },
-    {
-      "title": "Project Overthrow",
-      "bonus": "x2 GTA$ & RP",
-      "detail": "Bonus hebdomadaire détecté automatiquement.",
-      "priority": true,
-      "activityId": "",
-      "multiplier": 2
-    },
-    {
-      "title": "Madrazo Dispatch Services",
-      "bonus": "x2 GTA$ & RP",
-      "detail": "Bonus hebdomadaire détecté automatiquement.",
-      "priority": true,
-      "activityId": "",
-      "multiplier": 2
-    },
-    {
-      "title": "Gerald's Last Play",
-      "bonus": "x2 GTA$ & RP",
-      "detail": "Bonus hebdomadaire détecté automatiquement.",
-      "priority": true,
-      "activityId": "",
-      "multiplier": 2
-    },
-    {
-      "title": "Simeon's Premium Deluxe Repo Work",
-      "bonus": "x2 GTA$ & RP",
-      "detail": "Bonus hebdomadaire détecté automatiquement.",
-      "priority": true,
-      "activityId": "",
-      "multiplier": 2
-    },
-    {
-      "title": "Sumo (Remix)",
+      "title": "The Black Box File",
       "bonus": "x2 GTA$ & RP",
       "detail": "Bonus hebdomadaire détecté automatiquement.",
       "priority": true,
@@ -145,6 +33,38 @@
     },
     {
       "title": "The Brute Force File",
+      "bonus": "x2 GTA$ & RP",
+      "detail": "Bonus hebdomadaire détecté automatiquement.",
+      "priority": true,
+      "activityId": "",
+      "multiplier": 2
+    },
+    {
+      "title": "The Fine Art File",
+      "bonus": "x2 GTA$ & RP",
+      "detail": "Bonus hebdomadaire détecté automatiquement.",
+      "priority": true,
+      "activityId": "",
+      "multiplier": 2
+    },
+    {
+      "title": "The Project Breakaway File",
+      "bonus": "x2 GTA$ & RP",
+      "detail": "Bonus hebdomadaire détecté automatiquement.",
+      "priority": true,
+      "activityId": "",
+      "multiplier": 2
+    },
+    {
+      "title": "Hunting Pack (Remix)",
+      "bonus": "x2 GTA$ & RP",
+      "detail": "Bonus hebdomadaire détecté automatiquement.",
+      "priority": true,
+      "activityId": "",
+      "multiplier": 2
+    },
+    {
+      "title": "Community Series Jobs",
       "bonus": "x2 GTA$ & RP",
       "detail": "Bonus hebdomadaire détecté automatiquement.",
       "priority": true,
