@@ -1,14 +1,22 @@
 {
   "schemaVersion": 1,
-  "title": "Événements GTA Online • 2026-12-03 → 2026-12-09",
-  "periodStart": "2026-12-03",
-  "periodEnd": "2026-12-09",
-  "updatedAt": "2026-12-04T08:34:38.556871+00:00",
+  "title": "Événements GTA Online • 2026-12-10 → 2026-12-16",
+  "periodStart": "2026-12-10",
+  "periodEnd": "2026-12-16",
+  "updatedAt": "2026-12-11T03:24:35.878263+00:00",
   "sourceName": "GTABase • GTA Online Weekly Update",
   "sourceUrl": "https://www.gtabase.com/gta-online/weekly-update-bonuses-discounts",
   "global": [
     {
-      "title": "Operation Paper Trail",
+      "title": "Junk Energy Skydives",
+      "bonus": "x4 GTA$ & RP",
+      "detail": "Bonus hebdomadaire détecté automatiquement.",
+      "priority": true,
+      "activityId": "junk_energy",
+      "multiplier": 4
+    },
+    {
+      "title": "Project Overthrow",
       "bonus": "x3 GTA$ & RP",
       "detail": "Bonus hebdomadaire détecté automatiquement.",
       "priority": true,
@@ -16,15 +24,7 @@
       "multiplier": 3
     },
     {
-      "title": "Money Laundering",
-      "bonus": "x3 GTA$ & RP",
-      "detail": "Bonus hebdomadaire détecté automatiquement.",
-      "priority": true,
-      "activityId": "",
-      "multiplier": 3
-    },
-    {
-      "title": "The Black Box File",
+      "title": "Air Freight Cargo",
       "bonus": "x2 GTA$ & RP",
       "detail": "Bonus hebdomadaire détecté automatiquement.",
       "priority": true,
@@ -32,7 +32,7 @@
       "multiplier": 2
     },
     {
-      "title": "The Brute Force File",
+      "title": "LSA Operations",
       "bonus": "x2 GTA$ & RP",
       "detail": "Bonus hebdomadaire détecté automatiquement.",
       "priority": true,
@@ -40,7 +40,7 @@
       "multiplier": 2
     },
     {
-      "title": "The Fine Art File",
+      "title": "Flight School",
       "bonus": "x2 GTA$ & RP",
       "detail": "Bonus hebdomadaire détecté automatiquement.",
       "priority": true,
@@ -48,15 +48,7 @@
       "multiplier": 2
     },
     {
-      "title": "The Project Breakaway File",
-      "bonus": "x2 GTA$ & RP",
-      "detail": "Bonus hebdomadaire détecté automatiquement.",
-      "priority": true,
-      "activityId": "",
-      "multiplier": 2
-    },
-    {
-      "title": "Hunting Pack (Remix)",
+      "title": "Stockpile",
       "bonus": "x2 GTA$ & RP",
       "detail": "Bonus hebdomadaire détecté automatiquement.",
       "priority": true,
