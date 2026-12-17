@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "title": "Événements GTA Online • 2026-12-10 → 2026-12-16",
-  "periodStart": "2026-12-10",
-  "periodEnd": "2026-12-16",
-  "updatedAt": "2026-12-11T07:06:06.625161+00:00",
+  "title": "Événements GTA Online • 2026-12-17 → 2026-12-23",
+  "periodStart": "2026-12-17",
+  "periodEnd": "2026-12-23",
+  "updatedAt": "2026-12-17T16:32:20.040797+00:00",
   "sourceName": "GTABase • GTA Online Weekly Update",
   "sourceUrl": "https://www.gtabase.com/gta-online/weekly-update-bonuses-discounts",
   "global": [
     {
-      "title": "Junk Energy Skydives",
-      "bonus": "x4 GTA$ & RP",
+      "title": "Pizza This...",
+      "bonus": "x5 GTA$ & RP",
       "detail": "Bonus hebdomadaire détecté automatiquement.",
       "priority": true,
-      "activityId": "junk_energy",
-      "multiplier": 4
+      "activityId": "",
+      "multiplier": 5
     },
     {
-      "title": "Project Overthrow",
+      "title": "Entourage",
       "bonus": "x3 GTA$ & RP",
       "detail": "Bonus hebdomadaire détecté automatiquement.",
       "priority": true,
@@ -24,44 +24,20 @@
       "multiplier": 3
     },
     {
-      "title": "Air Freight Cargo",
-      "bonus": "x2 GTA$ & RP",
+      "title": "Beast vs. Slasher",
+      "bonus": "x3 GTA$ & RP",
       "detail": "Bonus hebdomadaire détecté automatiquement.",
       "priority": true,
       "activityId": "",
-      "multiplier": 2
-    },
-    {
-      "title": "LSA Operations",
-      "bonus": "x2 GTA$ & RP",
-      "detail": "Bonus hebdomadaire détecté automatiquement.",
-      "priority": true,
-      "activityId": "",
-      "multiplier": 2
-    },
-    {
-      "title": "Flight School",
-      "bonus": "x2 GTA$ & RP",
-      "detail": "Bonus hebdomadaire détecté automatiquement.",
-      "priority": true,
-      "activityId": "",
-      "multiplier": 2
-    },
-    {
-      "title": "Stockpile",
-      "bonus": "x2 GTA$ & RP",
-      "detail": "Bonus hebdomadaire détecté automatiquement.",
-      "priority": true,
-      "activityId": "",
-      "multiplier": 2
+      "multiplier": 3
     },
     {
       "title": "Community Series Jobs",
-      "bonus": "x2 GTA$ & RP",
+      "bonus": "x3 GTA$ & RP",
       "detail": "Bonus hebdomadaire détecté automatiquement.",
       "priority": true,
       "activityId": "",
-      "multiplier": 2
+      "multiplier": 3
     }
   ],
   "challenge": [],
